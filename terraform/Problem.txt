@@ -1,0 +1,45 @@
+Today I will do this project , using azure cloud:
+1. Automated Docker Deployment Pipeline on Cloud VM
+
+What You Build
+
+A complete CI/CD pipeline that:
+
+Creates infrastructure using Terraform
+Launches VM (AWS EC2 or Azure VM)
+Installs Docker automatically
+Pulls Docker image
+Deploys containerized app
+GitHub Actions redeploys automatically on push
+DevOps Skills Demonstrated
+Terraform IaC
+Linux provisioning
+Docker
+GitHub Actions
+SSH automation
+CI/CD pipelines
+Cloud basics
+Infrastructure lifecycle
+Architecture
+GitHub Repo
+    ↓
+GitHub Actions Pipeline
+    ↓
+Terraform creates VM
+    ↓
+Docker installed on VM
+    ↓
+Container deployed
+    ↓
+App accessible publicly
+Why This Is Good
+
+This is literally the foundation of modern DevOps.
+
+You show:
+
+infra automation
+deployment automation
+pipeline understanding
+container lifecycle
+
